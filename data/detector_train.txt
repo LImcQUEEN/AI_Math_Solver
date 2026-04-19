@@ -1,0 +1,1000 @@
+__label__math graph parabola y equals x squared minus 4
+__label__math solve for y in terms of x given 2y plus x equals 8
+__label__math find number of ways to arrange 4 books on shelf
+__label__notmath what is intermittent fasting
+__label__math find derivative of x squared
+__label__notmath can you talk to me
+__label__math compute derivative of e to the x
+__label__notmath how do I read more books
+__label__notmath how do I get from airport to city center in London
+__label__math simplify algebraic expression 4a plus 3b minus 2a plus b
+__label__notmath what are cultural norms in Dubai
+__label__notmath how do I make guacamole
+__label__math find the mean of 4 8 6 10 12
+__label__math find number of students if ratio of boys to girls is 3 to 2 and total is 100
+__label__math compute second derivative of x to the power 4
+__label__notmath who discovered electricity
+__label__notmath how much water should I drink per day
+__label__math compute line integral of vector field
+__label__notmath what is the largest country by area
+__label__math solve system of equations 2x plus y equals 7 and x minus y equals 2
+__label__math find expected value of fair coin flip where heads wins 2
+__label__notmath what is the best way to grill steak
+__label__notmath what causes earthquakes
+__label__math factor the expression x squared minus 16
+__label__math compute second derivative of x to the power 4
+__label__notmath what vitamins should I take daily
+__label__notmath what is a good vegan recipe
+__label__math find all divisors of 28
+__label__math compute standard deviation of 2 4 4 4 5 5 7 9
+__label__notmath how do I start painting as a hobby
+__label__notmath tell me a fun fact
+__label__math find volume of solid of revolution for y equals x from 0 to 1
+__label__notmath what is the best way to learn new skills
+__label__notmath how do I reduce stress naturally
+__label__notmath what is the best exercise for weight loss
+__label__math find eigenvalues of matrix 4 1 2 3
+__label__notmath who discovered electricity
+__label__math find derivative of cos x
+__label__math calculate area of equilateral triangle with side 8
+__label__notmath how do I wake up early
+__label__notmath suggest anime for beginners
+__label__math solve linear equation 5x equals 25
+__label__notmath how do I build a capsule wardrobe
+__label__notmath what is the best way to learn guitar
+__label__notmath how many calories should I eat per day
+__label__notmath what are symptoms of dehydration
+__label__notmath what is smart casual dress code
+__label__math compute maclaurin series for sin x
+__label__math calculate volume of cylinder with radius 2 and height 5
+__label__math find the 10th term of geometric sequence 3 6 12
+__label__math simplify sin 2x using double angle formula
+__label__notmath what is the best time to post on social media
+__label__notmath what tools do I need for basic home repairs
+__label__notmath what are popular birthday gift ideas
+__label__math find sin of 30 degrees
+__label__notmath how do I start painting as a hobby
+__label__math compute curl of vector field
+__label__notmath how do I rent a car abroad
+__label__math solve x squared plus 4x plus 4 equals 0
+__label__notmath what genre is the dark knight
+__label__math solve for y in terms of x given 2y plus x equals 8
+__label__notmath how do I get rid of pests in my home
+__label__notmath how do I improve my writing skills
+__label__notmath are you alive
+__label__notmath how do I get into photography
+__label__notmath how do I tie a tie
+__label__math simplify fraction 18 over 24
+__label__notmath how do I tie a tie
+__label__notmath hello how are you doing today
+__label__math find the value of sin squared x plus cos squared x
+__label__notmath who is the lead singer of coldplay
+__label__notmath what is a healthy BMI range
+__label__math solve simultaneous equations x plus y equals 5 and x minus y equals 1
+__label__notmath what is the theory of evolution
+__label__math find the amplitude of y equals 3 sin x
+__label__notmath what is the difference between wifi and ethernet
+__label__math find taylor series expansion of e to x
+__label__math calculate lateral surface area of cylinder radius 3 height 7
+__label__notmath recommend a hotel in Paris
+__label__math simplify expression 2 to the power 3 times 2 to the power 4
+__label__notmath what are signs of emotional manipulation
+__label__math divide 3.6 by 0.9
+__label__notmath what should I say in a job interview
+__label__math find volume of rectangular prism 4 by 3 by 2
+__label__math what is 2 plus 2
+__label__notmath how do I stay motivated
+__label__notmath how do I season cast iron pan
+__label__math find critical points of f of x equals x cubed minus 3x
+__label__notmath what are fun things to do on a rainy day
+__label__notmath what are benefits of meditation
+__label__math calculate distance between points 1 1 and 4 5
+__label__math solve linear equation 5x equals 25
+__label__notmath what are good first date ideas
+__label__math find the integral of x squared dx
+__label__math compute area of parallelogram with base 7 and height 5
+__label__notmath what is the best browser to use
+__label__math write equation of line through points 1 2 and 3 4
+__label__notmath what are the best netflix shows right now
+__label__notmath how do I write engaging content
+__label__notmath how do I declutter my home
+__label__math simplify expression 2 to the power 3 times 2 to the power 4
+__label__math find the remainder when 100 is divided by 7
+__label__notmath how do I iron a shirt properly
+__label__math differentiate sin x with respect to x
+__label__notmath what is the best way to clean shoes
+__label__notmath who wrote the harry potter series
+__label__notmath are you a robot
+__label__math solve modular arithmetic 17 mod 5
+__label__math simplify 3x plus 2x minus x
+__label__math compute volume of a sphere with radius 3
+__label__math find coordinates of centroid of triangle with vertices 0 0 6 0 3 6
+__label__math find the hypotenuse of right triangle with legs 3 and 4
+__label__math solve implicit differentiation of x squared plus y squared equals 25
+__label__math simplify fraction 18 over 24
+__label__math solve boundary value problem
+__label__math find partial derivative of f xy equals x squared plus y squared
+__label__math compute area of parallelogram with base 7 and height 5
+__label__math calculate volume of cylinder with radius 2 and height 5
+__label__math find mode of 2 3 3 4 5 3 6
+__label__notmath suggest a travel itinerary for 7 days in Italy
+__label__notmath how do I start a freelance career
+__label__notmath what is the best free video editing software
+__label__notmath what are signs of a toxic workplace
+__label__math solve trigonometric equation sin x equals 0.5
+__label__math compute area of trapezoid with parallel sides 4 and 6 height 3
+__label__math calculate median of dataset 3 7 5 1 9
+__label__notmath what are good plants for bedroom
+__label__math simplify expression 2 to the power 3 times 2 to the power 4
+__label__notmath how do I screenshot on windows
+__label__notmath what is the weather like in Iceland in December
+__label__math integrate sin x dx
+__label__notmath are you alive
+__label__notmath how do I boost my immune system
+__label__math calculate arc length of y equals x squared from 0 to 1
+__label__notmath what certifications are worth getting in tech
+__label__notmath how do I deal with loneliness
+__label__notmath what is the best way to network professionally
+__label__math solve the inequality 3x plus 1 greater than 10
+__label__math compute convolution of two functions
+__label__math solve absolute value equation abs x minus 3 equals 5
+__label__math find inflection points of f x equals x cubed
+__label__math compute binomial probability n equals 10 p equals 0.5 k equals 6
+__label__math solve linear programming problem maximize 3x plus 2y
+__label__notmath what are signs my pet is sick
+__label__notmath suggest a funny comedy series
+__label__notmath what is a good morning routine
+__label__notmath what is tiktok and how does it work
+__label__notmath what is a good vegan recipe
+__label__math two cars start from same point one going 60 other 80 km per hour find distance after 2 hours
+__label__math find the definite integral of x from 0 to 3
+__label__notmath what are some easy meal prep ideas
+__label__notmath what is the difference between debit and credit card
+__label__notmath what are the best horror movies ever made
+__label__math find the definite integral of x from 0 to 3
+__label__math compute residue of complex function
+__label__math solve x squared plus 4x plus 4 equals 0
+__label__math solve x squared plus 4x plus 4 equals 0
+__label__math solve linear programming problem maximize 3x plus 2y
+__label__notmath what are good drawing apps for beginners
+__label__math solve absolute value equation abs x minus 3 equals 5
+__label__math compute arctan of 1
+__label__math find sin of 30 degrees
+__label__math two numbers sum is 30 and difference is 6 find the numbers
+__label__notmath what is the difference between debit and credit card
+__label__notmath why is my computer running slow
+__label__math multiply matrices 1 2 3 4 and 5 6 7 8
+__label__notmath how do I cook pasta
+__label__notmath how do I remove a stain from clothes
+__label__notmath how do I meet new people as an adult
+__label__math find what percent 30 is of 120
+__label__notmath what wine goes with pasta
+__label__notmath how do I iron a shirt properly
+__label__notmath how do I dress business casual
+__label__notmath what are signs of a healthy relationship
+__label__math find particular solution of differential equation
+__label__notmath how do I ask for a raise
+__label__math use law of cosines to find side c given a equals 3 b equals 4 angle C equals 60
+__label__notmath what is the best antivirus software
+__label__math write equation of line through points 1 2 and 3 4
+__label__math calculate 15 times 13
+__label__notmath what are some easy meal prep ideas
+__label__math solve inequality 2x minus 3 less than 7
+__label__math what is the perimeter of equilateral triangle with side 5
+__label__notmath how do I fix a leaky faucet
+__label__notmath what paint colors make a room look bigger
+__label__notmath how do I train a puppy
+__label__math find area of regular hexagon with side 6
+__label__math find all solutions of cos x equals 0 between 0 and 2 pi
+__label__math use chain rule to differentiate sin of x squared
+__label__math solve trigonometric equation sin x equals 0.5
+__label__math a bag has 4 red and 6 blue balls probability of picking red
+__label__notmath how do I learn a new language fast
+__label__math find square root of 225
+__label__math a ladder 10 meters long leans against wall 6 meters high find distance from wall
+__label__math find probability of drawing ace from deck of cards
+__label__math find the area under curve y equals x squared from 0 to 2
+__label__notmath what is the difference between baking soda and baking powder
+__label__math simplify sin 2x using double angle formula
+__label__math compute residue of complex function
+__label__math what is 100 divided by 4
+__label__notmath what are top tourist spots in New York
+__label__notmath how do I set up two factor authentication
+__label__notmath what is the average salary for a software engineer
+__label__math calculate permutation 5 P 2
+__label__math find volume of rectangular prism 4 by 3 by 2
+__label__notmath what is the population of China
+__label__math find nth term formula for sequence 1 4 9 16 25
+__label__math how much is 500 minus 237
+__label__math compute sum of squares of first 10 integers
+__label__math find coordinates of centroid of triangle with vertices 0 0 6 0 3 6
+__label__notmath how do I get from airport to city center in London
+__label__math use chain rule to differentiate sin of x squared
+__label__math find roots of quadratic 2x squared plus 3x minus 2
+__label__notmath how do I write a good resume
+__label__notmath who wrote the song bohemian rhapsody
+__label__math compute compound interest on 500 at 4 percent for 3 years
+__label__notmath what language is spoken in Brazil
+__label__math solve separable differential equation
+__label__notmath what is the average salary for a software engineer
+__label__notmath what are best places to visit in Europe
+__label__notmath how does the internet work
+__label__math calculate distance between points 1 1 and 4 5
+__label__notmath how do I handle job rejection
+__label__math use lagrange multipliers to optimize f subject to constraint
+__label__math find x if 3x minus 7 equals 14
+__label__notmath how do I get over a breakup
+__label__math find the nth term of arithmetic sequence 2 5 8 11
+__label__notmath how do I improve my writing skills
+__label__math solve boundary value problem
+__label__notmath how do I grow plants at home
+__label__notmath how do I make homemade bread
+__label__notmath recommend a good budget smartphone
+__label__math solve for y in terms of x given 2y plus x equals 8
+__label__notmath how do I make new friends
+__label__math compute tan of 45 degrees
+__label__notmath what is the difference between wifi and ethernet
+__label__notmath what are benefits of meditation
+__label__math solve trigonometric equation sin x equals 0.5
+__label__math solve exponential equation 2 to the x equals 32
+__label__notmath what is a good anniversary surprise
+__label__notmath what camera should I buy as a beginner
+__label__notmath how do I edit photos on phone
+__label__notmath what is the best journaling method
+__label__math what is the perimeter of equilateral triangle with side 5
+__label__math calculate diagonal of rectangle 3 by 4
+__label__notmath what is the best way to learn guitar
+__label__math find mode of 2 3 3 4 5 3 6
+__label__math find partial derivative of f xy equals x squared plus y squared
+__label__math apply ratio test to determine series convergence
+__label__notmath how do I apply for a passport
+__label__notmath who painted the Mona Lisa
+__label__math find area of triangle with base 6 and height 4
+__label__math two numbers sum is 30 and difference is 6 find the numbers
+__label__notmath what is a good dental hygiene routine
+__label__math calculate perimeter of rectangle with length 5 and width 3
+__label__math solve the equation 4x plus 2 equals 18
+__label__math simplify 3x plus 2x minus x
+__label__notmath how do I make new year resolutions that stick
+__label__notmath recommend a good podcast about history
+__label__notmath what wine goes with pasta
+__label__notmath what is the cloud in computing
+__label__notmath what are travel insurance options
+__label__notmath what is global warming
+__label__math find general solution of second order linear ODE
+__label__math find the mean of 4 8 6 10 12
+__label__notmath what are signs of vitamin D deficiency
+__label__notmath how far is the moon from earth
+__label__math a tank fills in 4 hours and drains in 6 hours how long to fill when both open
+__label__notmath how do I plan a surprise party
+__label__math compute least common multiple of 12 and 18
+__label__notmath recommend me a good movie to watch
+__label__math find circumference of circle with diameter 10
+__label__notmath what are some must watch documentaries
+__label__notmath are you a robot
+__label__notmath what vitamins should I take daily
+__label__notmath how far is the moon from earth
+__label__notmath why is my phone battery draining fast
+__label__notmath what is the best time to exercise
+__label__math compute double integral of xy over unit square
+__label__math find the value of x if x over 3 equals 9
+__label__math apply gram schmidt process to orthogonalize vectors
+__label__notmath I am bored can we chat
+__label__notmath what is the best time to visit Japan
+__label__math verify identity tan x equals sin x over cos x
+__label__notmath how do I make new year resolutions that stick
+__label__math compute convolution of two functions
+__label__math graph parabola y equals x squared minus 4
+__label__math compute dot product of vectors 1 2 3 and 4 5 6
+__label__math a rectangle has area 48 and length 8 find the width
+__label__math calculate median of dataset 3 7 5 1 9
+__label__math find midpoint of segment from 0 0 to 4 6
+__label__notmath what are good skincare tips for beginners
+__label__notmath what is the pomodoro technique
+__label__math find number of ways to arrange 4 books on shelf
+__label__notmath how do I decorate a small apartment
+__label__notmath what is the best free video editing software
+__label__math solve laplace equation
+__label__notmath how do I improve my productivity at work
+__label__notmath best places to visit in South America
+__label__notmath how do I write a cover letter
+__label__math evaluate 5 factorial
+__label__notmath how do I screenshot on windows
+__label__notmath how do I start a youtube channel
+__label__notmath how do I find accommodation while traveling
+__label__notmath suggest a travel itinerary for 7 days in Italy
+__label__notmath what is the difference between 4G and 5G
+__label__math find all solutions of cos x equals 0 between 0 and 2 pi
+__label__math find the 10th term of geometric sequence 3 6 12
+__label__notmath what genre is the dark knight
+__label__math find derivative using product rule of x times sin x
+__label__math compute 7 to the power of 3
+__label__notmath what is the latest popular song
+__label__math find x if 3x minus 7 equals 14
+__label__notmath what is the difference between baking soda and baking powder
+__label__notmath what are the best horror movies ever made
+__label__notmath how much water should I drink per day
+__label__math compute arctan of 1
+__label__math apply gram schmidt process to orthogonalize vectors
+__label__math convert 90 degrees to radians
+__label__math apply law of sines to triangle with angle A 30 side a 5
+__label__math find local maximum of function x squared minus 4x plus 3
+__label__notmath what are tips for public speaking
+__label__math find nth term formula for sequence 1 4 9 16 25
+__label__notmath what is a healthy BMI range
+__label__math find length of curve parametrically defined
+__label__notmath how do I grow followers on instagram
+__label__math solve linear equation 5x equals 25
+__label__notmath what should I eat for breakfast
+__label__math solve linear system using Gaussian elimination
+__label__notmath what is the tallest mountain in the world
+__label__math calculate probability of rolling sum 7 with two dice
+__label__notmath what platform should I use for blogging
+__label__math find the period of function y equals sin 2x
+__label__math find the integral of x squared dx
+__label__math find derivative of ln x
+__label__math find inverse of matrix 2 1 5 3
+__label__math compute arctan of 1
+__label__notmath what is the speed of light
+__label__notmath how do I handle conflict with a partner
+__label__math calculate lateral surface area of cylinder radius 3 height 7
+__label__math a bag has 4 red and 6 blue balls probability of picking red
+__label__notmath hi there nice to meet you
+__label__math integrate sin x dx
+__label__notmath what is the speed of light
+__label__notmath how old is the universe
+__label__math find area of triangle with base 6 and height 4
+__label__math solve modular arithmetic 17 mod 5
+__label__notmath what is a VPN and do I need one
+__label__notmath who invented the telephone
+__label__math find the y intercept of y equals 2x minus 4
+__label__math find horizontal asymptote of rational function
+__label__notmath how do I stop biting my nails
+__label__math solve the inequality 3x plus 1 greater than 10
+__label__notmath how do I remove a stain from clothes
+__label__math find area of regular hexagon with side 6
+__label__math compute tan of 45 degrees
+__label__math find local maximum of function x squared minus 4x plus 3
+__label__math compute orthogonal complement of subspace
+__label__notmath how do I start a youtube channel
+__label__notmath how do I create a blog
+__label__notmath what is the best laundry detergent
+__label__math verify identity tan x equals sin x over cos x
+__label__notmath what should I eat for breakfast
+__label__notmath what is global warming
+__label__notmath how do I write a birthday card
+__label__notmath what album should I listen to today
+__label__notmath how do I update my laptop
+__label__math find inflection points of f x equals x cubed
+__label__math find the mean of 4 8 6 10 12
+__label__math solve absolute value equation abs x minus 3 equals 5
+__label__notmath how do I find accommodation while traveling
+__label__math store sells 120 items at 15 each calculate total revenue
+__label__notmath what is the best way to network professionally
+__label__notmath what are good hashtags for instagram
+__label__notmath what vitamins are good for hair growth
+__label__math find taylor series expansion of e to x
+__label__math compute volume of cone with radius 3 and height 4
+__label__notmath how do I overcome fear of public speaking
+__label__notmath what should I name my cat
+__label__notmath who invented the telephone
+__label__notmath why is my computer running slow
+__label__notmath how do I store leftovers properly
+__label__notmath what are signs of burnout
+__label__math solve differential equation dy dx equals 2x
+__label__math evaluate 5 factorial
+__label__notmath who is the current US president
+__label__notmath how do I say thank you in Japanese
+__label__math find the value of x if x over 3 equals 9
+__label__math find projection of vector a onto vector b
+__label__notmath what foods are high in protein
+__label__math find volume of solid of revolution for y equals x from 0 to 1
+__label__notmath how do I take care of a dog
+__label__notmath how do I deal with a difficult coworker
+__label__notmath what is mindfulness and how to practice it
+__label__math find vertex of parabola y equals x squared minus 6x plus 8
+__label__math solve exponential equation 2 to the x equals 32
+__label__math convert 90 degrees to radians
+__label__notmath why is my phone battery draining fast
+__label__math compute volume of cone with radius 3 and height 4
+__label__notmath can you tell me a joke
+__label__math convert 90 degrees to radians
+__label__math compute combination 10 choose 3
+__label__notmath who wrote the song bohemian rhapsody
+__label__notmath how do I improve my credit score
+__label__notmath how do I find cheap flights
+__label__math if 3 workers finish job in 12 days how long for 6 workers
+__label__notmath what camera should I buy as a beginner
+__label__notmath who directed avengers endgame
+__label__math multiply matrices 1 2 3 4 and 5 6 7 8
+__label__math a car depreciates 15 percent per year from value 20000 find value after 3 years
+__label__math find circumference of circle with diameter 10
+__label__notmath what are signs someone likes you
+__label__notmath how do I handle job rejection
+__label__math find the area of a circle with radius 7
+__label__math calculate distance between points 1 1 and 4 5
+__label__math compute chi square statistic for observed and expected frequencies
+__label__notmath how long to boil eggs for hard boiled
+__label__notmath how do I wrap a present nicely
+__label__notmath how do I ask for a raise
+__label__math find the definite integral of x from 0 to 3
+__label__math find gradient of scalar field
+__label__notmath what are the best productivity apps
+__label__math subtract fractions 3 over 4 minus 1 over 8
+__label__notmath good morning hope you have a great day
+__label__notmath how do I wake up early
+__label__math find the 75th percentile of normal distribution
+__label__notmath recommend a good budget smartphone
+__label__math compute 15 percent of 80
+__label__math find the amplitude of y equals 3 sin x
+__label__notmath how do I meet new people as an adult
+__label__math find eigenvalues of matrix 4 1 2 3
+__label__notmath how do I write a birthday card
+__label__math calculate correlation coefficient between two datasets
+__label__math solve differential equation dy dx equals 2x
+__label__math find null space of matrix
+__label__math find null space of matrix
+__label__math find the value of sin squared x plus cos squared x
+__label__math find characteristic equation of differential equation
+__label__notmath how do I get into photography
+__label__notmath how do I train a puppy
+__label__math add fractions 1 over 3 plus 1 over 4
+__label__notmath who painted the Mona Lisa
+__label__notmath how do I improve my productivity at work
+__label__notmath how do I introduce myself professionally
+__label__notmath what is a good budget for a 25 year old
+__label__notmath what is a good recipe for chicken soup
+__label__math simplify algebraic expression 4a plus 3b minus 2a plus b
+__label__math convert pi over 4 radians to degrees
+__label__math evaluate 2 to the power 10
+__label__notmath what should I say in a job interview
+__label__notmath what are the best netflix shows right now
+__label__notmath recommend a good gift for my friend
+__label__math compute dot product of vectors 1 2 3 and 4 5 6
+__label__math compute 7 to the power of 3
+__label__notmath what are good conversation starters
+__label__notmath what ingredients do I need for pizza dough
+__label__math find the nth term of arithmetic sequence 2 5 8 11
+__label__notmath how do I go viral on social media
+__label__notmath what is the plot of the movie Inception
+__label__math solve simultaneous equations x plus y equals 5 and x minus y equals 1
+__label__math solve inequality 2x minus 3 less than 7
+__label__notmath what is the best moisturizer for dry skin
+__label__notmath recommend me a good movie to watch
+__label__notmath what are fashion trends this year
+__label__math calculate cube root of 125
+__label__notmath what are best places to visit in Europe
+__label__math how much is 500 minus 237
+__label__math solve for x in 2x plus 5 equals 15
+__label__notmath how do I plan a surprise party
+__label__notmath what makes a good headline
+__label__notmath how do I write a good tweet
+__label__math compute volume of a sphere with radius 3
+__label__notmath how do I apologize to someone I hurt
+__label__math compute area of parallelogram with base 7 and height 5
+__label__math evaluate 2 to the power 10
+__label__math compute combination 10 choose 3
+__label__notmath what are good habits to build
+__label__notmath hey whats up
+__label__math write equation of line through points 1 2 and 3 4
+__label__notmath how do I deal with loneliness
+__label__notmath what is the best way to clean shoes
+__label__notmath what are fun things to do on a rainy day
+__label__math factor the expression x squared minus 16
+__label__notmath how do I change my password
+__label__notmath what is the most popular sport in the world
+__label__notmath what is the latest popular song
+__label__math if population grows at 2 percent per year from 1000 find population after 5 years
+__label__notmath what is a good budget for a 25 year old
+__label__math solve laplace equation
+__label__math simplify log base 10 of 1000
+__label__notmath who is the most famous actor right now
+__label__math find area of triangle with base 6 and height 4
+__label__notmath how do I rent a car abroad
+__label__notmath what currency is used in Thailand
+__label__notmath how do I grow plants at home
+__label__notmath recommend me a restaurant near downtown
+__label__notmath what are good skills to put on a resume
+__label__notmath what is the difference between 4G and 5G
+__label__notmath who won the world cup last year
+__label__math compute surface integral over sphere
+__label__notmath what are signs of vitamin D deficiency
+__label__math find the greatest common divisor of 48 and 36
+__label__notmath how do I reduce stress naturally
+__label__math apply law of sines to triangle with angle A 30 side a 5
+__label__math find the y intercept of y equals 2x minus 4
+__label__notmath who won the oscar for best picture
+__label__math compute double integral of xy over unit square
+__label__math differentiate sin x with respect to x
+__label__notmath how do I build a self care routine
+__label__math find the limit as x approaches 0 of sin x over x
+__label__notmath what do you think about life
+__label__notmath what is the meaning of life
+__label__math find saddle points of multivariable function
+__label__math find the period of function y equals sin 2x
+__label__math solve for x in 2x plus 5 equals 15
+__label__notmath how do I recover deleted files
+__label__notmath how do I cook pasta
+__label__notmath how do I manage a remote team
+__label__math compute limit as x approaches infinity of 1 over x
+__label__math determine if series 1 over n squared converges
+__label__notmath what is the best video game of 2024
+__label__math find roots of quadratic 2x squared plus 3x minus 2
+__label__math find inflection points of f x equals x cubed
+__label__math compute standard deviation of 2 4 4 4 5 5 7 9
+__label__notmath what is DNA
+__label__math a ladder 10 meters long leans against wall 6 meters high find distance from wall
+__label__notmath who is the current US president
+__label__math find z score for value 75 mean 70 standard deviation 5
+__label__notmath can you suggest a healthy dinner idea
+__label__notmath suggest a good book to read this weekend
+__label__math find gradient of scalar field
+__label__notmath who is the lead singer of coldplay
+__label__math expand the expression 2 times x plus 3
+__label__math find volume of rectangular prism 4 by 3 by 2
+__label__notmath what is the best time to visit Japan
+__label__notmath what is the best way to clean a bathroom
+__label__notmath what decorations should I use for Christmas
+__label__math find the radius of circle with area 49 pi
+__label__math find horizontal asymptote of rational function
+__label__notmath what are some must watch documentaries
+__label__math find the amplitude of y equals 3 sin x
+__label__notmath how do I set boundaries with family
+__label__math find characteristic equation of differential equation
+__label__notmath how do I make guacamole
+__label__math a rectangle has area 48 and length 8 find the width
+__label__notmath how do I make fried rice at home
+__label__math solve heat equation with boundary conditions
+__label__math find area of regular hexagon with side 6
+__label__math compute derivative of e to the x
+__label__notmath how do I make sushi at home
+__label__math find saddle points of multivariable function
+__label__math calculate magnitude of vector 3 4 5
+__label__notmath how do I meditate for beginners
+__label__notmath what does RAM do in a computer
+__label__math find probability of drawing ace from deck of cards
+__label__notmath how do I stretch before a workout
+__label__math find critical points of f of x equals x cubed minus 3x
+__label__notmath what are the best indoor plants
+__label__notmath what is the tallest mountain in the world
+__label__math apply Laplace transform to solve IVP
+__label__notmath what is the KonMari method
+__label__notmath what is your name
+__label__notmath how do I improve my posture
+__label__math integrate sin x dx
+__label__notmath how do I apologize to someone I hurt
+__label__notmath what ingredients do I need for pizza dough
+__label__math find all prime factors of 360
+__label__notmath how do I start a small business
+__label__math find rank of matrix 1 2 3 4 5 6 7 8 9
+__label__math apply quotient rule to differentiate x over cos x
+__label__math what is 100 divided by 4
+__label__notmath do you like music
+__label__math convert pi over 4 radians to degrees
+__label__notmath what is your name
+__label__math compute limit as x approaches infinity of 1 over x
+__label__math use lagrange multipliers to optimize f subject to constraint
+__label__notmath hello how are you doing today
+__label__notmath how long to boil eggs for hard boiled
+__label__math find particular solution of differential equation
+__label__notmath how do I improve my sleep quality
+__label__notmath what are signs of a healthy relationship
+__label__math calculate cube root of 125
+__label__notmath how do I write a good resume
+__label__math simplify 3x plus 2x minus x
+__label__math if a shirt costs 40 and is on 25 percent discount what is the sale price
+__label__math use law of cosines to find side c given a equals 3 b equals 4 angle C equals 60
+__label__math if population grows at 2 percent per year from 1000 find population after 5 years
+__label__notmath how do I create a blog
+__label__notmath how do I deal with a toxic friend
+__label__notmath what causes hair loss and how to prevent it
+__label__notmath what are cultural norms in Dubai
+__label__notmath what are popular birthday gift ideas
+__label__notmath how do I improve my communication skills
+__label__math find sum of arithmetic series with first term 1 and last term 100
+__label__math john has 5 apples and buys 3 more how many does he have
+__label__math multiply 0.5 by 0.2
+__label__math find critical points of f of x equals x cubed minus 3x
+__label__notmath what is the best time to post on social media
+__label__notmath what is the best app for learning Spanish
+__label__math find the value of x if x over 3 equals 9
+__label__math expand the expression 2 times x plus 3
+__label__math find sum of arithmetic series with first term 1 and last term 100
+__label__math simplify sin 2x using double angle formula
+__label__notmath how do I deal with anxiety
+__label__math compute volume of a sphere with radius 3
+__label__math what is the slope of line y equals 3x plus 2
+__label__notmath how do I make sushi at home
+__label__math compute integral of cos x dx
+__label__math compute jacobian matrix
+__label__notmath what are top tourist spots in New York
+__label__notmath hi there nice to meet you
+__label__math divide 3.6 by 0.9
+__label__math compute derivative of e to the x
+__label__notmath what is your favorite color
+__label__math verify identity tan x equals sin x over cos x
+__label__notmath how do I organize my day
+__label__math calculate 15 times 13
+__label__notmath recommend a hotel in Paris
+__label__math compute trace of matrix 1 2 3 4
+__label__notmath what is the best way to grill steak
+__label__notmath good evening how was your day
+__label__notmath how do I set boundaries with family
+__label__math is 97 a prime number
+__label__math factor the expression x squared minus 16
+__label__math find rank of matrix 1 2 3 4 5 6 7 8 9
+__label__math calculate magnitude of vector 3 4 5
+__label__notmath how do I unclog a drain
+__label__math find closed form of geometric series sum
+__label__notmath how do I get rid of acne
+__label__notmath do you have feelings
+__label__math compute 15 percent of 80
+__label__math compute volume of cone with radius 3 and height 4
+__label__math find vertex of parabola y equals x squared minus 6x plus 8
+__label__notmath how do I start a small business
+__label__notmath how is the weather today
+__label__notmath what is the plot of the movie Inception
+__label__math apply divergence theorem to surface integral
+__label__notmath what is the cloud in computing
+__label__math calculate cos of 60 degrees
+__label__math calculate median of dataset 3 7 5 1 9
+__label__notmath good evening how was your day
+__label__notmath how do I fix my wifi connection
+__label__math factor x squared minus 5x plus 6
+__label__notmath do you have feelings
+__label__notmath recommend me a restaurant near downtown
+__label__notmath how do I build muscle at home
+__label__math subtract fractions 3 over 4 minus 1 over 8
+__label__notmath how do I make homemade bread
+__label__math calculate cos of 60 degrees
+__label__math solve implicit differentiation of x squared plus y squared equals 25
+__label__math compute compound interest on 500 at 4 percent for 3 years
+__label__notmath what should I pack for a beach vacation
+__label__notmath how do I avoid getting sick while traveling
+__label__math integrate by parts u equals x dv equals e to x
+__label__notmath how do I set goals and achieve them
+__label__math a tank fills in 4 hours and drains in 6 hours how long to fill when both open
+__label__notmath how do I find my personal style
+__label__notmath what are signs of a toxic workplace
+__label__math find fibonacci sequence up to 10 terms
+__label__notmath what is the most popular sport in the world
+__label__math find the 75th percentile of normal distribution
+__label__math determine if vectors are linearly independent
+__label__notmath what is the meaning of life
+__label__math apply euler method to solve ODE numerically
+__label__math find midpoint of segment from 0 0 to 4 6
+__label__notmath what is the best laundry detergent
+__label__notmath what is the best antivirus software
+__label__math apply law of sines to triangle with angle A 30 side a 5
+__label__notmath how old is the universe
+__label__math calculate lateral surface area of cylinder radius 3 height 7
+__label__math calculate correlation coefficient between two datasets
+__label__math john has 5 apples and buys 3 more how many does he have
+__label__math use law of cosines to find side c given a equals 3 b equals 4 angle C equals 60
+__label__notmath who won the oscar for best picture
+__label__math a car depreciates 15 percent per year from value 20000 find value after 3 years
+__label__notmath suggest a good book to read this weekend
+__label__notmath who are you
+__label__notmath what are good hashtags for instagram
+__label__notmath what foods are high in protein
+__label__math compute chi square statistic for observed and expected frequencies
+__label__math convert decimal 25 to binary
+__label__notmath what are visa requirements for USA
+__label__math factor x squared minus 5x plus 6
+__label__math compute standard deviation of 2 4 4 4 5 5 7 9
+__label__math find the radius of circle with area 49 pi
+__label__notmath what is the best app for learning Spanish
+__label__notmath how do I set up two factor authentication
+__label__math find power series representation of 1 over 1 minus x
+__label__notmath how do I avoid getting sick while traveling
+__label__notmath how do I build muscle at home
+__label__notmath who are you
+__label__notmath how do I delete my browsing history
+__label__notmath what are the best indoor plants
+__label__math expand the expression 2 times x plus 3
+__label__math find the integral of x squared dx
+__label__notmath how do I season cast iron pan
+__label__notmath how do I improve my posture
+__label__notmath how do I deal with a difficult coworker
+__label__math compute least common multiple of 12 and 18
+__label__math find cross product of vectors 1 0 0 and 0 1 0
+__label__notmath best places to visit in South America
+__label__math multiply 0.5 by 0.2
+__label__math compute maclaurin series for sin x
+__label__math apply euler method to solve ODE numerically
+__label__notmath what are visa requirements for USA
+__label__notmath what is a VPN and do I need one
+__label__math apply quotient rule to differentiate x over cos x
+__label__math solve the equation 4x plus 2 equals 18
+__label__notmath how do I change my password
+__label__notmath how do I find cheap flights
+__label__math compute area of trapezoid with parallel sides 4 and 6 height 3
+__label__notmath how do I deal with a toxic friend
+__label__notmath recommend a good gift for my friend
+__label__math find surface area of a cube with side 4
+__label__notmath what are signs of emotional manipulation
+__label__math simplify algebraic expression 4a plus 3b minus 2a plus b
+__label__notmath how do I say thank you in Japanese
+__label__math find the area of a circle with radius 7
+__label__math what is the slope of line y equals 3x plus 2
+__label__notmath what is the best time to exercise
+__label__notmath how do I stretch before a workout
+__label__notmath how do I grow followers on instagram
+__label__notmath how do I get rid of dark circles
+__label__math evaluate 5 factorial
+__label__math compute area of trapezoid with parallel sides 4 and 6 height 3
+__label__math find projection of vector a onto vector b
+__label__math solve logarithm equation log base 2 of x equals 5
+__label__math find derivative of cos x
+__label__math what is the sum of first 50 natural numbers
+__label__math find cross product of vectors 1 0 0 and 0 1 0
+__label__math find derivative of cos x
+__label__math find fibonacci sequence up to 10 terms
+__label__notmath what is the difference between LLC and sole proprietorship
+__label__math apply divergence theorem to surface integral
+__label__notmath how do I take care of my hair
+__label__math determine if series 1 over n squared converges
+__label__math calculate diagonal of rectangle 3 by 4
+__label__notmath how do I manage a remote team
+__label__notmath who directed avengers endgame
+__label__notmath what is the best vacuum cleaner
+__label__math solve logarithm equation log base 2 of x equals 5
+__label__math simplify log base 10 of 1000
+__label__math calculate diagonal of rectangle 3 by 4
+__label__math find midpoint of segment from 0 0 to 4 6
+__label__notmath hey whats up
+__label__notmath what are signs someone likes you
+__label__notmath what is the best exercise for weight loss
+__label__math find inverse Laplace transform
+__label__math find variance of dataset 1 2 3 4 5
+__label__notmath what currency is used in Thailand
+__label__math find derivative of x squared
+__label__notmath how do I deal with anxiety
+__label__math compute determinant of 2x2 matrix 1 2 3 4
+__label__notmath how do I stop procrastinating
+__label__notmath what is your favorite color
+__label__math find the area of a circle with radius 7
+__label__math calculate probability of rolling sum 7 with two dice
+__label__notmath what are signs my pet is sick
+__label__notmath what is the population of China
+__label__math solve linear system using Gaussian elimination
+__label__notmath how do I write a good tweet
+__label__notmath what should I name my cat
+__label__math round 3.14159 to two decimal places
+__label__notmath how do I save money on groceries
+__label__notmath what is the best way to learn new skills
+__label__math find sum of arithmetic series with first term 1 and last term 100
+__label__math a train travels 300 km in 3 hours find its speed
+__label__math find derivative using product rule of x times sin x
+__label__math find length of curve parametrically defined
+__label__math compute second derivative of x to the power 4
+__label__notmath what are symptoms of dehydration
+__label__math find power series representation of 1 over 1 minus x
+__label__math find the value of sin squared x plus cos squared x
+__label__notmath how do I invest my savings
+__label__math find surface area of a cube with side 4
+__label__notmath how do I compress a file to zip
+__label__notmath suggest anime for beginners
+__label__notmath how do I boost my immune system
+__label__math what is 2 plus 2
+__label__math differentiate x cubed plus 2x squared minus x
+__label__math find x if 3x minus 7 equals 14
+__label__notmath can you tell me a joke
+__label__notmath how do I write engaging content
+__label__math what is the sum of first 50 natural numbers
+__label__notmath what is feng shui
+__label__notmath how do I make new friends
+__label__math find the hypotenuse of right triangle with legs 3 and 4
+__label__notmath how do I make fried rice at home
+__label__notmath what causes earthquakes
+__label__math find derivative of ln x
+__label__math diagonalize a 2x2 matrix
+__label__notmath what is the difference between LLC and sole proprietorship
+__label__math compute binomial probability n equals 10 p equals 0.5 k equals 6
+__label__notmath how do I improve my credit score
+__label__math find all solutions of cos x equals 0 between 0 and 2 pi
+__label__math find basis for vector space spanned by given vectors
+__label__math calculate simple interest on 1000 at 5 percent for 2 years
+__label__notmath what do you think about life
+__label__math compute integral of cos x dx
+__label__notmath what platform should I use for blogging
+__label__notmath what is a good recipe for chicken soup
+__label__math find the area under curve y equals x squared from 0 to 2
+__label__notmath what is a good morning routine
+__label__math calculate arc length of y equals x squared from 0 to 1
+__label__math solve differential equation dy dx equals 2x
+__label__math solve exponential equation 2 to the x equals 32
+__label__math find circumference of circle with diameter 10
+__label__notmath how do I soundproof a room
+__label__notmath how do I make coffee without a machine
+__label__notmath how do I stop procrastinating
+__label__math find basis for vector space spanned by given vectors
+__label__math what is the perimeter of equilateral triangle with side 5
+__label__math a train travels 300 km in 3 hours find its speed
+__label__notmath how do I invest my savings
+__label__math integrate by parts u equals x dv equals e to x
+__label__notmath how do I go viral on social media
+__label__notmath how do I deal with back pain
+__label__notmath how do I switch careers
+__label__notmath how many planets are in the solar system
+__label__notmath what decorations should I use for Christmas
+__label__math apply quotient rule to differentiate x over cos x
+__label__notmath how do I make my room cozy
+__label__math compute limit as x approaches infinity of 1 over x
+__label__math find the area under curve y equals x squared from 0 to 2
+__label__notmath what is work life balance
+__label__notmath recommend a backpacking route through Southeast Asia
+__label__notmath how do I learn a new language fast
+__label__math calculate perimeter of rectangle with length 5 and width 3
+__label__math find closed form of geometric series sum
+__label__notmath how do I whiten my teeth naturally
+__label__notmath what are good skills to put on a resume
+__label__math find all prime factors of 360
+__label__math calculate volume of cylinder with radius 2 and height 5
+__label__math find angle sum of interior angles of pentagon
+__label__notmath I am bored can we chat
+__label__notmath what are good drawing apps for beginners
+__label__notmath can you suggest a healthy dinner idea
+__label__math find the limit as x approaches 0 of sin x over x
+__label__math find derivative of ln x
+__label__math find angle sum of interior angles of pentagon
+__label__notmath what is the best browser to use
+__label__math find the remainder when 100 is divided by 7
+__label__math if 3 workers finish job in 12 days how long for 6 workers
+__label__math solve simultaneous equations x plus y equals 5 and x minus y equals 1
+__label__math compute determinant of 2x2 matrix 1 2 3 4
+__label__math calculate permutation 5 P 2
+__label__math find number of students if ratio of boys to girls is 3 to 2 and total is 100
+__label__notmath how do I start a freelance career
+__label__notmath what is DNA
+__label__math compute sum of squares of first 10 integers
+__label__notmath how do I make coffee without a machine
+__label__notmath what are good habits to build
+__label__math find the y intercept of y equals 2x minus 4
+__label__notmath what is the theory of evolution
+__label__notmath how do I store leftovers properly
+__label__math find roots of quadratic 2x squared plus 3x minus 2
+__label__math compute line integral of vector field
+__label__math find the nth term of arithmetic sequence 2 5 8 11
+__label__notmath how do I fix my wifi connection
+__label__math calculate probability of rolling sum 7 with two dice
+__label__math find the limit as x approaches 0 of sin x over x
+__label__notmath how do I edit photos on phone
+__label__math find sin of 30 degrees
+__label__notmath can you talk to me
+__label__math find volume of solid of revolution for y equals x from 0 to 1
+__label__math find variance of dataset 1 2 3 4 5
+__label__notmath how do I improve my sleep quality
+__label__math find inverse Laplace transform
+__label__notmath what is the largest country by area
+__label__notmath how long should I bake a cake
+__label__notmath what album should I listen to today
+__label__math solve the inequality 3x plus 1 greater than 10
+__label__math find surface area of a cube with side 4
+__label__math add fractions 1 over 3 plus 1 over 4
+__label__notmath do you like music
+__label__notmath how do I read more books
+__label__math use chain rule to differentiate sin of x squared
+__label__math find the hypotenuse of right triangle with legs 3 and 4
+__label__notmath suggest a funny comedy series
+__label__math compute jacobian matrix
+__label__math what is the slope of line y equals 3x plus 2
+__label__math differentiate x cubed plus 2x squared minus x
+__label__notmath who wrote the harry potter series
+__label__notmath when did world war 2 end
+__label__notmath how do I get over a breakup
+__label__notmath how long should I bake a cake
+__label__notmath how many calories should I eat per day
+__label__notmath how do I handle conflict with a partner
+__label__math calculate arc length of y equals x squared from 0 to 1
+__label__notmath what does RAM do in a computer
+__label__math calculate simple interest on 1000 at 5 percent for 2 years
+__label__math apply Laplace transform to solve IVP
+__label__math differentiate x cubed plus 2x squared minus x
+__label__math find z score for value 75 mean 70 standard deviation 5
+__label__notmath what is the capital of France
+__label__notmath what should I wear to a job interview
+__label__notmath how do I stay motivated
+__label__math round 3.14159 to two decimal places
+__label__notmath what should I pack for a beach vacation
+__label__notmath recommend a good thriller novel
+__label__notmath how do I apply for a passport
+__label__math compute double integral of xy over unit square
+__label__notmath how does the internet work
+__label__math differentiate sin x with respect to x
+__label__math solve for x in 2x plus 5 equals 15
+__label__math find all divisors of 28
+__label__math find the 10th term of geometric sequence 3 6 12
+__label__math compute tan of 45 degrees
+__label__math find expected value of fair coin flip where heads wins 2
+__label__math calculate area of equilateral triangle with side 8
+__label__notmath what is the best video game of 2024
+__label__notmath what is the best journaling method
+__label__notmath what are good conversation starters
+__label__math compute surface integral over sphere
+__label__notmath tell me something interesting
+__label__notmath how do I deal with back pain
+__label__notmath how do I compress a file to zip
+__label__notmath how do I update my laptop
+__label__math compute trace of matrix 1 2 3 4
+__label__math calculate area of equilateral triangle with side 8
+__label__math determine if vectors are linearly independent
+__label__notmath when did world war 2 end
+__label__math apply ratio test to determine series convergence
+__label__notmath what is intermittent fasting
+__label__math find variance of dataset 1 2 3 4 5
+__label__math solve separable differential equation
+__label__math store sells 120 items at 15 each calculate total revenue
+__label__math solve the equation 4x plus 2 equals 18
+__label__notmath how do I stop biting my nails
+__label__notmath what language is spoken in Brazil
+__label__notmath what are good icebreaker questions
+__label__notmath what are the best industries to work in right now
+__label__notmath good morning hope you have a great day
+__label__math find partial derivative of f xy equals x squared plus y squared
+__label__notmath what are the best industries to work in right now
+__label__math find angle sum of interior angles of pentagon
+__label__math if a shirt costs 40 and is on 25 percent discount what is the sale price
+__label__math convert binary 1010 to decimal
+__label__notmath how do I recover deleted files
+__label__notmath how do I save money on groceries
+__label__math solve system of equations 2x plus y equals 7 and x minus y equals 2
+__label__math calculate perimeter of rectangle with length 5 and width 3
+__label__notmath what is the weather like in Iceland in December
+__label__notmath how do I block ads on youtube
+__label__math solve system of equations 2x plus y equals 7 and x minus y equals 2
+__label__notmath how do I take care of a dog
+__label__math simplify log base 10 of 1000
+__label__notmath recommend a good thriller novel
+__label__notmath what are travel insurance options
+__label__notmath recommend a good podcast about history
+__label__math find square root of 225
+__label__notmath how do I choose furniture for my home
+__label__notmath how many planets are in the solar system
+__label__notmath what is a good anniversary surprise
+__label__notmath what is the capital of France
+__label__notmath how do I switch careers
+__label__math find the greatest common divisor of 48 and 36
+__label__math factor x squared minus 5x plus 6
+__label__math find derivative using product rule of x times sin x
+__label__math find mode of 2 3 3 4 5 3 6
+__label__notmath what is tiktok and how does it work
+__label__math find inverse of matrix 2 1 5 3
+__label__notmath how do I backup my phone photos
+__label__math is 97 a prime number
+__label__notmath how do I be more confident
+__label__math compute curl of vector field
+__label__notmath who is the most famous actor right now
+__label__math compute integral of cos x dx
+__label__math calculate cos of 60 degrees
+__label__notmath what certifications are worth getting in tech
+__label__notmath how is the weather today
+__label__notmath how do I backup my phone photos
+__label__math convert binary 1010 to decimal
+__label__notmath how do I block ads on youtube
+__label__math find derivative of x squared
+__label__notmath how do I be more confident
+__label__math find the period of function y equals sin 2x
+__label__notmath how do I wrap a present nicely
+__label__math convert decimal 25 to binary
+__label__math find general solution of second order linear ODE
+__label__math convert pi over 4 radians to degrees
+__label__math find local maximum of function x squared minus 4x plus 3
+__label__notmath who won the world cup last year
+__label__notmath what makes a good headline
+__label__notmath how do I improve my communication skills
+__label__notmath how do I delete my browsing history
+__label__notmath how do I write a cover letter
+__label__math find the radius of circle with area 49 pi
+__label__notmath tell me something interesting
+__label__math compute orthogonal complement of subspace
+__label__math solve heat equation with boundary conditions
+__label__math diagonalize a 2x2 matrix
+__label__math two cars start from same point one going 60 other 80 km per hour find distance after 2 hours
+__label__notmath what is work life balance
+__label__math find what percent 30 is of 120
+__label__notmath recommend a backpacking route through Southeast Asia
+__label__math solve logarithm equation log base 2 of x equals 5
+__label__notmath what are good first date ideas
+__label__math find coordinates of centroid of triangle with vertices 0 0 6 0 3 6
+__label__notmath tell me a fun fact

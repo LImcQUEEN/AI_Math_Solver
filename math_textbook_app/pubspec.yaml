@@ -1,0 +1,61 @@
+name: math_textbook_app
+description: A Flutter application for solving math equations with a traditional textbook aesthetic.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Image picking and handling
+  image_picker: ^1.0.0
+  
+  # HTTP requests to backend
+  http: ^1.1.0
+  
+  # JSON serialization
+  json_annotation: ^4.8.0
+  
+  # For better image caching (optional but recommended)
+  cached_network_image: ^3.3.0
+  
+  # Path provider for file operations
+  path_provider: ^2.1.0
+  
+  # Intl for date formatting
+  intl: ^0.19.0
+
+  # Google Fonts
+  google_fonts: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+  
+  # JSON serialization codegen
+  json_serializable: ^6.7.0
+  build_runner: ^2.4.0
+
+flutter:
+  uses-material-design: true
+ 
+  # Uncomment and add your app fonts here if using custom fonts
+  fonts:
+    - family: Kalam
+      fonts:
+        - asset: assets/fonts/Kalam-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Kalam-Bold.ttf
+          weight: 700
+ 
+  # Uncomment to add assets
+  assets:
+    - assets/images/
+    - assets/paper_texture.png
